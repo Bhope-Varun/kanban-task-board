@@ -2,6 +2,9 @@
 
 A modern Trello-style task management application built with React.js and Vite. The application helps users organize and track tasks through different workflow stages using an intuitive Kanban board interface.
 
+
+**LIVE LINK** : https://kanban-task-board-brown-three.vercel.app/
+
 ## Features
 
 ### Core Features
